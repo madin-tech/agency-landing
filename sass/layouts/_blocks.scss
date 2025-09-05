@@ -1,0 +1,18 @@
+.blocks{
+    @include space-between();
+    margin-bottom: 146px;
+    .left{
+        margin-top: 2rem;
+        @include col-start(3rem);
+        h5{
+            @include font(500, 2.2rem, 3.2rem, $violet);
+        }
+        p{
+    @include font(400, 1.6rem, 2.6rem, $light-grey);
+        }
+        button{
+            margin-top: 7.5rem;
+    @include button-transparent(1.3rem 3.8rem, $violet, 1.6rem);
+        }
+    }
+}

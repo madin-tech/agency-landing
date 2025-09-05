@@ -1,0 +1,59 @@
+.hero-page{
+.together{
+    margin-top: 11rem;
+    @include space-between();
+        .left {
+        
+                @include col-start(1.6rem);
+        
+                h1 {
+                    @include font(700, 7rem, 8.1rem, $almost-black);
+        
+                }
+        
+                h4 {
+                    @include font(500, 2.2rem, 2.8rem, $black);
+                }
+        
+                .buttons {
+                    margin-top: 5rem;
+                    @include row-align-cen(2.8rem);
+        
+                    button {
+                        @include button(1.5rem 3.4rem, $white, 1.8rem);
+                    }
+        
+                    .play {
+                        @include font(700, 1.8rem, 2.8rem, $black);
+                        @include row-align-cen(2.5rem);
+                    }
+                }
+            }
+            .right{
+
+                position: relative;
+                .box{
+        //   @include row-align-cen(-80px);
+          .img{
+            background-image: url(../../images/lampochka.png);
+            background-position: top;
+            background-repeat: no-repeat;
+            // background-size: cover;
+            
+          }
+          .bg-data{
+                position: absolute;
+                    z-index: -1;
+                    top: 40px;
+                    right: 290px;          
+          }
+                }
+                // .lampa{
+                    // position: absolute;
+                    // z-index: -1;
+                    // top: 5px;
+                    // left: 0;
+                // }
+            }
+}
+}

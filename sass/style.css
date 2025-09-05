@@ -1,0 +1,362 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+html {
+  font-size: 10px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-page .together {
+  margin-top: 11rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.hero-page .together .left {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: start;
+  gap: 1.6rem;
+}
+
+.hero-page .together .left h1 {
+  font-weight: 700;
+  font-size: 7rem;
+  line-height: 8.1rem;
+  color: #0B1B35;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero-page .together .left h4 {
+  font-weight: 500;
+  font-size: 2.2rem;
+  line-height: 2.8rem;
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero-page .together .left .buttons {
+  margin-top: 5rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  gap: 2.8rem;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.hero-page .together .left .buttons button {
+  border-radius: 10px;
+  padding: 1.5rem 3.4rem;
+  color: #FFFFFF;
+  background-color: #FF6600;
+  border: none;
+}
+
+.hero-page .together .left .buttons .play {
+  font-weight: 700;
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  gap: 2.5rem;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.hero-page .together .right {
+  position: relative;
+}
+
+.hero-page .together .right .box .img {
+  background-image: url(../../images/lampochka.png);
+  background-position: top;
+  background-repeat: no-repeat;
+}
+
+.hero-page .together .right .box .bg-data {
+  position: absolute;
+  z-index: -1;
+  top: 40px;
+  right: 290px;
+}
+
+.header {
+  padding-top: 4.8rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+
+.header .mid {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  gap: 4rem;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.header .mid nav {
+  font-weight: 500;
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+}
+
+.header .mid nav:hover {
+  font-weight: 700;
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+}
+
+.header .buttons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  gap: 1rem;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.header .buttons h5 {
+  font-weight: 500;
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+  cursor: pointer;
+}
+
+.header .buttons button {
+  border-radius: 10px;
+  padding: 1.8rem 3rem;
+  color: #FFFFFF;
+  background-color: #FF6600;
+  border: none;
+}
+
+.goal {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 2rem;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 181px;
+}
+
+.goal h6 {
+  font-weight: 700;
+  font-size: 1.4rem;
+  line-height: 2.8rem;
+  color: #8A898E;
+  font-family: "Poppins", sans-serif;
+}
+
+.goal h2 {
+  font-weight: 700;
+  font-size: 5.2rem;
+  line-height: 2.8rem;
+  color: #0B1B35;
+  font-family: "Poppins", sans-serif;
+}
+
+.goal .mid {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  gap: 5rem;
+  margin-top: 10rem;
+}
+
+.goal .mid .box {
+  border-radius: 28px;
+  -webkit-box-shadow: 0px 2.77px 2.21px 0px rgba(0, 0, 0, 0.0197), 0px 6.65px 5.32px 0px rgba(0, 0, 0, 0.0283), 0px 12.52px 10.02px 0px rgba(0, 0, 0, 0.035), 0px 22.34px 17.87px 0px rgba(0, 0, 0, 0.0417), 0px 41.78px 33.42px 0px rgba(0, 0, 0, 0.0503), 0px 100px 80px 0px rgba(0, 0, 0, 0.07);
+          box-shadow: 0px 2.77px 2.21px 0px rgba(0, 0, 0, 0.0197), 0px 6.65px 5.32px 0px rgba(0, 0, 0, 0.0283), 0px 12.52px 10.02px 0px rgba(0, 0, 0, 0.035), 0px 22.34px 17.87px 0px rgba(0, 0, 0, 0.0417), 0px 41.78px 33.42px 0px rgba(0, 0, 0, 0.0503), 0px 100px 80px 0px rgba(0, 0, 0, 0.07);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 1.8rem;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 3.5rem 2.5rem;
+}
+
+.goal .mid .box img {
+  height: 76px;
+  width: 76px;
+}
+
+.goal .mid .box .video {
+  height: 57px;
+  width: 76px;
+}
+
+.goal .mid .box h3 {
+  font-weight: 700;
+  font-size: 3.6rem;
+  line-height: 2.8rem;
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 1.4rem;
+}
+
+.goal .mid .box p {
+  font-weight: 400;
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+}
+
+.goal .mid .box button {
+  border-radius: 10px;
+  padding: 1.5rem 3.6rem;
+  color: #FFFFFF;
+  background-color: #FF6600;
+  border: none;
+}
+
+.goal .mid .box .different {
+  margin-top: 1.2rem;
+}
+
+.blocks {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 146px;
+}
+
+.blocks .left {
+  margin-top: 2rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: start;
+  gap: 3rem;
+}
+
+.blocks .left h5 {
+  font-weight: 500;
+  font-size: 2.2rem;
+  line-height: 3.2rem;
+  color: #1E0E62;
+  font-family: "Poppins", sans-serif;
+}
+
+.blocks .left p {
+  font-weight: 400;
+  font-size: 1.6rem;
+  line-height: 2.6rem;
+  color: #15143966;
+  font-family: "Poppins", sans-serif;
+}
+
+.blocks .left button {
+  margin-top: 7.5rem;
+  border-radius: 10px;
+  padding: 1.3rem 3.8rem;
+  color: #1E0E62;
+  background-color: transparent;
+  border: 2px solid #EBEAED;
+}
+/*# sourceMappingURL=style.css.map */
