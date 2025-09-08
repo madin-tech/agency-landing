@@ -1,0 +1,42 @@
+.meet-team{
+    @include col-cen(2rem);
+    margin-top: 15rem;
+            h6 {
+                    @include font(700, 1.4rem, 2.8rem, $grey);
+                }
+            
+                h2 {
+                    @include font(700, 5.2rem, 2.8rem, $almost-black);
+                }
+                .mid{
+                    @include row(3rem);
+   .box{
+    margin-top: 5rem;
+   
+                    .top {
+                        @include col-cen(1.6rem);
+                        padding: 3rem 5rem 3rem 5rem;
+                        border: 2px solid $btn-border;
+                        border-radius: 10px 10px 0 0 ;
+                        img{
+                            margin-bottom: 1rem;
+                        }
+                            h5 {
+                                    @include font(500, 2.2rem, 3.2rem, $violet);
+                                }
+                            
+                                h6 {
+                                    @include font(700, 1.4rem, 2.6rem, $light-grey);
+                                }
+                    }
+                    
+                        .bottom {
+                            @include row(0);
+                            &-box{
+                                padding: 2rem 5rem 2rem 5rem;
+                                border: 2px solid $btn-border;
+                            }
+                        }
+   }
+                }
+}

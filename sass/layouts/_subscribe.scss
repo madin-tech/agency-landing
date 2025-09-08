@@ -1,0 +1,12 @@
+.subscribe{
+        @include col-cen(2rem);
+        margin-top: 11rem;
+        
+            h6 {
+                @include font(700, 1.4rem, 2.8rem, $grey);
+            }
+        
+            h2 {
+                @include font(700, 5.2rem, 2.8rem, $almost-black);
+            }
+}

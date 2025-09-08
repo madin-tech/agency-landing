@@ -359,4 +359,256 @@ html {
   background-color: transparent;
   border: 2px solid #EBEAED;
 }
+
+.clients-opinion {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 2rem;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-top: 14rem;
+}
+
+.clients-opinion h6 {
+  font-weight: 700;
+  font-size: 1.4rem;
+  line-height: 2.8rem;
+  color: #8A898E;
+  font-family: "Poppins", sans-serif;
+}
+
+.clients-opinion h2 {
+  font-weight: 700;
+  font-size: 5.2rem;
+  line-height: 2.8rem;
+  color: #0B1B35;
+  font-family: "Poppins", sans-serif;
+}
+
+.clients-opinion .mid {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-top: 10rem;
+}
+
+.clients-opinion .mid .boxes {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 8rem;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.clients-opinion .mid .boxes .box {
+  padding: 3rem;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  gap: 3rem;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+}
+
+.clients-opinion .mid .boxes .box .right {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: start;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: start;
+  gap: 1.3rem;
+}
+
+.clients-opinion .mid .boxes .box .right h6 {
+  font-weight: 500;
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+  color: #0B1B35;
+  font-family: "Poppins", sans-serif;
+}
+
+.clients-opinion .mid .boxes .box .right p {
+  font-weight: 500;
+  font-size: 1.4rem;
+  line-height: 2.6rem;
+  color: #8A898E;
+  font-family: "Poppins", sans-serif;
+}
+
+.meet-team {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 2rem;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-top: 15rem;
+}
+
+.meet-team h6 {
+  font-weight: 700;
+  font-size: 1.4rem;
+  line-height: 2.8rem;
+  color: #8A898E;
+  font-family: "Poppins", sans-serif;
+}
+
+.meet-team h2 {
+  font-weight: 700;
+  font-size: 5.2rem;
+  line-height: 2.8rem;
+  color: #0B1B35;
+  font-family: "Poppins", sans-serif;
+}
+
+.meet-team .mid {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  gap: 3rem;
+}
+
+.meet-team .mid .box {
+  margin-top: 5rem;
+}
+
+.meet-team .mid .box .top {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 1.6rem;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 3rem 5rem 3rem 5rem;
+  border: 2px solid #EBEAED;
+  border-radius: 10px 10px 0 0;
+}
+
+.meet-team .mid .box .top img {
+  margin-bottom: 1rem;
+}
+
+.meet-team .mid .box .top h5 {
+  font-weight: 500;
+  font-size: 2.2rem;
+  line-height: 3.2rem;
+  color: #1E0E62;
+  font-family: "Poppins", sans-serif;
+}
+
+.meet-team .mid .box .top h6 {
+  font-weight: 700;
+  font-size: 1.4rem;
+  line-height: 2.6rem;
+  color: #15143966;
+  font-family: "Poppins", sans-serif;
+}
+
+.meet-team .mid .box .bottom {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+  gap: 0;
+}
+
+.meet-team .mid .box .bottom-box {
+  padding: 2rem 5rem 2rem 5rem;
+  border: 2px solid #EBEAED;
+}
+
+.subscribe {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 2rem;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-top: 11rem;
+}
+
+.subscribe h6 {
+  font-weight: 700;
+  font-size: 1.4rem;
+  line-height: 2.8rem;
+  color: #8A898E;
+  font-family: "Poppins", sans-serif;
+}
+
+.subscribe h2 {
+  font-weight: 700;
+  font-size: 5.2rem;
+  line-height: 2.8rem;
+  color: #0B1B35;
+  font-family: "Poppins", sans-serif;
+}
 /*# sourceMappingURL=style.css.map */

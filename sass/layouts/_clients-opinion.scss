@@ -1,0 +1,38 @@
+.clients-opinion{
+        @include col-cen(2rem);
+            margin-top: 14rem;
+        h6 {
+                @include font(700, 1.4rem, 2.8rem, $grey);
+            }
+        
+            h2 {
+                @include font(700, 5.2rem, 2.8rem, $almost-black);
+            }
+
+.mid{
+@include space-between();
+margin-top: 10rem;
+.boxes{
+    @include col-cen(8rem);
+                .box {
+                    padding: 3rem ;
+                        display: flex;
+                            flex-direction: row;
+                            gap: 3rem;
+                            align-items: start;
+                
+                        .right {
+                            @include col-start(1.3rem);
+                
+                            h6 {
+                                @include font(500, 1.8rem, 2.8rem, $almost-black);
+                            }
+                
+                            p {
+                                @include font(500, 1.4rem, 2.6rem, $grey);
+                            }
+                        }
+                    }
+}
+}
+}
