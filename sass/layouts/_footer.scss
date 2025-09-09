@@ -1,0 +1,25 @@
+.footer{
+  
+.top{
+    @include space-between();
+    padding-bottom: 3rem;
+    border-bottom: 2px solid $btn-border;
+    margin-bottom: 4rem;
+        p {
+                @include font(400, 1.6rem, 2.6rem, $violet);
+            }
+        
+            .footer-left {
+                @include font(400, 1.6rem, 2.6rem, $violet);
+                @include row-align-cen(4rem);
+        
+                a {
+                    text-decoration: none;
+                }
+            }
+}
+.last{
+@include font(400, 1.6rem, 2.6rem, $light-grey);
+margin-bottom: 4rem;
+}
+}
